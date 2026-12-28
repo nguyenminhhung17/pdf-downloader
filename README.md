@@ -1,4 +1,4 @@
-# PDF Downloader
+#PDF Downloader
 
 A simple JavaScript tool to convert Google Drive images into PDF files.
 
@@ -99,3 +99,9 @@ A simple JavaScript tool to convert Google Drive images into PDF files.
 })();
 ```
 
+## Source Reference
+
+This script is modified based on the following projects:
+
+- [mhsohan/How-to-download-protected-view-only-files-from-google-drive-](https://github.com/mhsohan/How-to-download-protected-view-only-files-from-google-drive-)
+- [zeltox/Google-Drive-PDF-Downloader](https://github.com/zeltox/Google-Drive-PDF-Downloader)
